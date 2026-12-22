@@ -4,6 +4,10 @@
 
 Age of Empires IV için bağımsız strateji çalışması. Örnek değerler maç verisi değildir. Sayfa sunucuya maç kaydı göndermez. Alanlar yenilemede silinir. CSV dosyalarını önce indirin.
 
+## 22 Aralık 2026
+
+- [5.1](v5.1.html) 14 kaynak, metin içi atıflar, ölçüm kuralları ve ekran genişliğine uyarlanan üretim ve maç kayıt formları.
+
 ## 21 Aralık 2026
 
 - [5.0](v5.0.html) 14 ana bölüm, iki planın karşılaştırması, on medeniyet deneyi ve 50 maçlık kayıt çizelgesi.
