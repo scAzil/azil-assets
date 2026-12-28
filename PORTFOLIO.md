@@ -25,9 +25,9 @@ Arazi Atlası, harita ve saha kayıtlarını yerel arşivde birleştirir; Video 
 ## Elektronik ve ilk proje arşivi
 
 - [AZiL Elektronik Atölyesi](https://github.com/scAzil/azil-elektronik-atolyesi): Arduino UNO R3 ve Pico W için 35 tarım, meteoroloji, hidrometri ve küçük robotik eğitim projesi (v0.2, deneysel; fiziksel doğrulama bekliyor).
-- [Pico Makro Klavye](https://github.com/scAzil/pico-makro-klavye): Raspberry Pi Pico ile oyun tuşlarından oluşan küçük klavye.
-- [Pico W Telegram Kontrolü](https://github.com/scAzil/pico-w-telegram-led-sicaklik): Pico W üzerinden LED ve sıcaklık denemesi.
-- [ServoTimer2](https://github.com/scAzil/ServoTimer2): Arduino'nun zamanlayıcı çakışmaları için arşivlenen üçüncü taraf servo kütüphanesi; özgün yazarlar ilgili depoda belirtilir.
+- [AZiL Pico Makro Klavye](https://github.com/scAzil/pico-makro-klavye): CircuitPython ile beş fiziksel tuşlu USB HID eğitim klavyesi, v0.2. Masaüstü mantık testleri var; gerçek Pico/USB testi bekliyor.
+- [AZiL Pico W Telegram Kontrolü](https://github.com/scAzil/pico-w-telegram-led-sicaklik): güvenli yerel yapılandırma, izinli sohbet listesi ve doğrulamalı TLS gerektiren LED/sıcaklık deneyi. Çevrimiçi kontrol varsayılan kapalı; gerçek cihaz ve bağlantı testi bekliyor.
+- [ServoTimer2](https://github.com/scAzil/ServoTimer2): Michael Margolis ve Nick Bontrager'ın üçüncü taraf Arduino/AVR arşivi; özgün kaynak korunmuş, Türkçe/İngilizce kullanım ve zamanlayıcı çakışma rehberi ve masaüstü testleri eklenmiş.
 
 ## Yayın ilkeleri
 
