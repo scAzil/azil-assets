@@ -24,6 +24,7 @@ Arazi Atlası, harita ve saha kayıtlarını yerel arşivde birleştirir; Video 
 
 ## Elektronik ve ilk proje arşivi
 
+- [AZiL Elektronik Atölyesi](https://github.com/scAzil/azil-elektronik-atolyesi): Arduino UNO R3 ve Pico W için 35 tarım, meteoroloji, hidrometri ve küçük robotik eğitim projesi (v0.2, deneysel; fiziksel doğrulama bekliyor).
 - [Pico Makro Klavye](https://github.com/scAzil/pico-makro-klavye): Raspberry Pi Pico ile oyun tuşlarından oluşan küçük klavye.
 - [Pico W Telegram Kontrolü](https://github.com/scAzil/pico-w-telegram-led-sicaklik): Pico W üzerinden LED ve sıcaklık denemesi.
 - [ServoTimer2](https://github.com/scAzil/ServoTimer2): Arduino'nun zamanlayıcı çakışmaları için arşivlenen üçüncü taraf servo kütüphanesi; özgün yazarlar ilgili depoda belirtilir.
